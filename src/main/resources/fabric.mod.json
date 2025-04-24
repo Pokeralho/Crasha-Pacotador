@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "crasha-pacotador",
+	"version": "1.0.0",
+	"name": "Crasha Pacotador",
+	"description": "Nem te conto",
+	"authors": ["´Pokeralho"],
+	"contact": {
+		"homepage": "https://fabricmc.net/"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/crasha-pacotador/icon.png",
+	"environment": "server",
+	"entrypoints": {
+		"main": [
+			"com.et.CrashaPacotador"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.13",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
